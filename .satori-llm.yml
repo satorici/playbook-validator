@@ -11,27 +11,27 @@ install:
 - .venv/bin/pip install pyspector==0.2.2
 lint:
   ruff_check:
-    setSeverity: 2
+    setSeverity: 4
     run:
     - .venv/bin/ruff check --output-format=json .
 format:
   ruff_format:
-    setSeverity: 1
+    setSeverity: 5
     run:
     - .venv/bin/ruff format --check .
 types:
   pyrefly:
-    setSeverity: 2
+    setSeverity: 3
     run:
     - .venv/bin/pyrefly check
 unit:
   pytest:
     assertReturnCode: 0
-    setSeverity: 3
+    setSeverity: 2
     run:
     - .venv/bin/pytest -q
 security:
   pyspector:
-    setSeverity: 4
+    setSeverity: 1
     run:
     - .venv/bin/pyspector scan . -f json
