@@ -254,6 +254,7 @@ valid_notify_to = [
     "discord://channel",
     "datadog://key",
     "telegram://bot:chat",
+    "webhook://grok",
     "slack",
     "email",
     "discord",
